@@ -379,6 +379,10 @@ Configuration de collecte (`ossec.conf`) :
 
 ---
 
+## 📄 Rapport du projet
+
+[Consulter le rapport complet (PDF)](Rapport_PAM_IAM_SOC.pdf)
+
 ## Auteure
 
 **Jbeli Fayrouz**
