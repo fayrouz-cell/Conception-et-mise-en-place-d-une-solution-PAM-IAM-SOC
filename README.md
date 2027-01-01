@@ -377,6 +377,11 @@ Configuration de collecte (`ossec.conf`) :
 - [Docker](https://docs.docker.com/)
 - [MITRE ATT&CK](https://attack.mitre.org/)
 
+  ## 📄 Rapport du projet
+
+[Consulter le rapport complet (PDF)](Rapport_PAM_IAM_SOC.pdf)
+
+
 ---
 
 ## 📄 Rapport du projet
